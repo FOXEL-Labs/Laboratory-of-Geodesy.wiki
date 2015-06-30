@@ -1,0 +1,23 @@
+## Laboratory of Geodesy <br /> Research and development in geodesy
+
+<p align="justify">
+The laboratory of geodesy of the FOXEL Labs research center is committed to research
+in geodesy related to FOXEL and photogrammetry in general. Research are conducted
+to define a framework for photogrammetric results toward cadastral accuracy.
+</p>
+
+## Laboratory fellows
+
+This section gives a presentation of the laboratory of photogrammetry fellows starting by the laboratory direction : 
+
+<img src="https://github.com/FOXEL-Labs/Laboratory-of-Geodesy/blob/master/people/space.jpg?raw=true" width="32">
+<img src="https://github.com/FOXEL-Labs/Laboratory-of-Geodesy/blob/master/people/nils-hamel.jpg?raw=true" width="160">
+
+<img src="https://github.com/FOXEL-Labs/Laboratory-of-Geodesy/blob/master/people/space.jpg?raw=true" width="32">
+**Nils Hamel** <br /> 
+<img src="https://github.com/FOXEL-Labs/Laboratory-of-Geodesy/blob/master/people/space.jpg?raw=true" width="32">
+Laboratory Director
+
+## Publications
+
+## Internal organisation
