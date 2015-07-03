@@ -115,8 +115,8 @@ This example considers a small and narrow street which is a typical complicated 
 </p>
 
 <p align="center">
-<a href="https://raw.githubusercontent.com/FoxelSA/foxel-laboratories/master/CH1903+/doc/image/rte/tour-de-boel-FOXEL-SITG.png">
-<img src="https://raw.githubusercontent.com/FoxelSA/foxel-laboratories/master/CH1903+/doc/image/rte/tour-de-boel-FOXEL-SITG.png?raw=true" width="512"> <br />
+<a href="https://raw.githubusercontent.com/FOXEL-Labs/Laboratory-of-Geodesy/master/pubs/rigid-transformation-estimation-031115/images/tour-de-boel-FOXEL-SITG.png">
+<img src="https://raw.githubusercontent.com/FOXEL-Labs/Laboratory-of-Geodesy/master/pubs/rigid-transformation-estimation-031115/images//tour-de-boel-FOXEL-SITG.png?raw=true" width="512"> <br />
 <i>Full resolution image</i>
 </a> <br />
 <i>FOXEL photogrammetric points set (colored) aligned in CH1903+ MN95/NF02 coordinates system overimposed with LIDAR-MNS points set (gray) on the basis of data from Système d'information du territoire à Genève (SITG), extracted in March 2015</i> <br />
@@ -132,8 +132,8 @@ Because our photogrammetric results of this street digitization are dense enough
 </p>
 
 <p align="center">
-<a href="https://raw.githubusercontent.com/FoxelSA/foxel-laboratories/master/CH1903+/doc/image/rte/orthophoto-SITG-scale-balance.jpg">
-<img src="https://raw.githubusercontent.com/FoxelSA/foxel-laboratories/master/CH1903+/doc/image/rte/orthophoto-SITG-scale-balance.jpg?raw=true" width="386"> <br />
+<a href="https://raw.githubusercontent.com/FOXEL-Labs/Laboratory-of-Geodesy/master/pubs/rigid-transformation-estimation-031115/images/orthophoto-SITG-scale-balance.jpg">
+<img src="https://raw.githubusercontent.com/FOXEL-Labs/Laboratory-of-Geodesy/master/pubs/rigid-transformation-estimation-031115/images/orthophoto-SITG-scale-balance.jpg?raw=true" width="386"> <br />
 <i>Full resolution image</i>
 </a> <br />
 <i>Tour-de-Boël street orthophotography from Système d'information du territoire à Genève (SITG), extracted in March 2015</i>
@@ -144,8 +144,8 @@ The previous <i>SITG</i> orthophotography is scaled in order to precisely match 
 </p>
 
 <p align="center">
-<a href="https://raw.githubusercontent.com/FoxelSA/foxel-laboratories/master/CH1903+/doc/image/rte/orthophoto-FOXEL-balance-interpolated.png">
-<img src="https://raw.githubusercontent.com/FoxelSA/foxel-laboratories/master/CH1903+/doc/image/rte/orthophoto-FOXEL-balance-interpolated.png?raw=true" width="386"> <br />
+<a href="https://raw.githubusercontent.com/FOXEL-Labs/Laboratory-of-Geodesy/master/pubs/rigid-transformation-estimation-031115/images/orthophoto-FOXEL-balance-interpolated.png">
+<img src="https://raw.githubusercontent.com/FOXEL-Labs/Laboratory-of-Geodesy/master/pubs/rigid-transformation-estimation-031115/images/orthophoto-FOXEL-balance-interpolated.png?raw=true" width="386"> <br />
 <i>Full resolution image</i>
 </a> <br />
 <i>Tour-de-Boël street orthophotography computed on the basis of CH1903+ aligned FOXEL photogrammetric points set</i>
@@ -162,8 +162,8 @@ The second case we consider focus on the <i>International Monument to the Reform
 </p>
 
 <p align="center">
-<a href="https://raw.githubusercontent.com/FoxelSA/foxel-laboratories/master/CH1903+/doc/image/rte/bastions-1-FOXEL-SITG.png">
-<img src="https://raw.githubusercontent.com/FoxelSA/foxel-laboratories/master/CH1903+/doc/image/rte/bastions-1-FOXEL-SITG.png?raw=true" width="512"> <br />
+<a href="https://raw.githubusercontent.com/FOXEL-Labs/Laboratory-of-Geodesy/master/pubs/rigid-transformation-estimation-031115/images/bastions-1-FOXEL-SITG.png">
+<img src="https://raw.githubusercontent.com/FOXEL-Labs/Laboratory-of-Geodesy/master/pubs/rigid-transformation-estimation-031115/images/bastions-1-FOXEL-SITG.png?raw=true" width="512"> <br />
 <i>Full resolution image</i>
 </a> <br />
 <i>FOXEL photogrammetric points set (colored) aligned in CH1903+ MN95/NF02 coordinates system overimposed with LIDAR-MNS points set (gray) on the basis of data from Système d'information du territoire à Genève (SITG), extracted in March 2015</i> <br />
@@ -175,8 +175,8 @@ The following second image shows the same alignment results from a point of view
 </p>
 
 <p align="center">
-<a href="https://raw.githubusercontent.com/FoxelSA/foxel-laboratories/master/CH1903+/doc/image/rte/bastions-2-FOXEL-SITG.png">
-<img src="https://raw.githubusercontent.com/FoxelSA/foxel-laboratories/master/CH1903+/doc/image/rte/bastions-2-FOXEL-SITG.png?raw=true" width="512"> <br />
+<a href="https://raw.githubusercontent.com/FOXEL-Labs/Laboratory-of-Geodesy/master/pubs/rigid-transformation-estimation-031115/images/bastions-2-FOXEL-SITG.png">
+<img src="https://raw.githubusercontent.com/FOXEL-Labs/Laboratory-of-Geodesy/master/pubs/rigid-transformation-estimation-031115/images/bastions-2-FOXEL-SITG.png?raw=true" width="512"> <br />
 <i>Full resolution image</i>
 </a> <br />
 <i>FOXEL photogrammetric points set (colored) aligned in CH1903+ MN95/NF02 coordinates system overimposed with LIDAR-MNS points set (gray) on the basis of data from Système d'information du territoire à Genève (SITG), extracted in March 2015</i> <br />
