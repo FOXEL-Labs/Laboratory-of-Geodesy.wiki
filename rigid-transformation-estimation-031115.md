@@ -2,7 +2,7 @@
 
 <br />
 
-<b>Nils Hamel - FOXEL SA</b> <br />
+<b>Nils Hamel - FOXEL</b> <br />
 Mathematician developer <br />
 Department of Research and Development
 
