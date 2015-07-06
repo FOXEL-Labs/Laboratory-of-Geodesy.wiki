@@ -35,4 +35,6 @@ This section gives access to the links to the laboratory of geodesy publications
 
 * [[N. Hamel, Rigid transformation estimation (FOXEL Labs Letters, March 2015)|rigid-transformation-estimation-031115]]
 
+### Laboratory publications
+
 ## Internal organisation
