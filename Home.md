@@ -33,6 +33,6 @@ This section gives access to the links to the laboratory of geodesy publications
 
 ### Laboratory letters
 
-* [[Rigid transformation estimation for FOXEL photogrammetric results certification|rigid-transformation-estimation-031115]]
+* [[N. Hamel, Rigid transformation estimation (_FOXEL Labs Letters, March 11, 2015)_|rigid-transformation-estimation-031115]]
 
 ## Internal organisation
