@@ -27,4 +27,12 @@ Laboratory Director
 
 ## Publications
 
+<p align="justify">
+This section gives access to the links to the laboratory of geodesy publications. Those publication are separated in two categories that are letters and publications. Publication have to be understood as usual when letter are more in the direction of smaller papers used mainly to properly drive the conducted researches. Letters are most of the time published using wiki platform rather than proper PDF files. 
+</p>
+
+### Laboratory letters
+
+* [[Rigid transformation estimation for FOXEL photogrammetric results certification|rigid-transformation-estimation-031115]]
+
 ## Internal organisation
