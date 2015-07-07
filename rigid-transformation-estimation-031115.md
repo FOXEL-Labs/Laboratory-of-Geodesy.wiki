@@ -115,12 +115,11 @@ This example considers a small and narrow street which is a typical complicated 
 </p>
 
 <p align="center">
-<a href="https://raw.githubusercontent.com/FOXEL-Labs/Laboratory-of-Geodesy/master/pubs/rigid-transformation-estimation-031115/images/tour-de-boel-FOXEL-SITG.png">
-<img src="https://raw.githubusercontent.com/FOXEL-Labs/Laboratory-of-Geodesy/master/pubs/rigid-transformation-estimation-031115/images//tour-de-boel-FOXEL-SITG.png?raw=true" width="512"> <br />
+<a href="https://raw.githubusercontent.com/FOXEL-Labs/Laboratory-of-Certification/master/pubs/geodetic-certification-lc-gc070715-sig-070715/images/site-environment.jpg">
+<img src="https://raw.githubusercontent.com/FOXEL-Labs/Laboratory-of-Certification/master/pubs/geodetic-certification-lc-gc070715-sig-070715/images/site-environment.jpg?raw=true" width="512"> <br />
 <i>Full resolution image</i>
 </a> <br />
-<i>FOXEL photogrammetric points set (colored) aligned in CH1903+ MN95/NF02 coordinates system overimposed with LIDAR-MNS points set (gray) on the basis of data from Système d'information du territoire à Genève (SITG), extracted in March 2015</i> <br />
-<i>Infography composed with <a href="http://www.danielgm.net/cc/">CloudCompare</a> software</i>
+<i>Illustration of the trench site environment taken during the second digitisation</i>
 </p>
 
 <p align="justify">
