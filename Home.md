@@ -33,7 +33,7 @@ This section gives access to the links to the laboratory of geodesy publications
 
 ### Laboratory letters
 
-* [[N. Hamel, Rigid transformation estimation (Research Letters, March 2015)|Geodetic certification LC GC0715 SIG 0715]]
+[[N. Hamel, Rigid transformation estimation (FOXEL Labs Letters, March 2015)|rigid-transformation-estimation-031115]]
 
 ### Laboratory publications
 
